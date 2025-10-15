@@ -47,12 +47,13 @@
       <scope>test</scope>
     </dependency>
 
-    <!-- Optional: internal module/project -->
+    <!-- Optional: internal module/project 
     <dependency>
       <groupId>com.selenium</groupId>
       <artifactId>SeptemberBatch</artifactId>
       <version>0.0.1-SNAPSHOT</version>
     </dependency>
+    -->
 
   </dependencies>
 
